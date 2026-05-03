@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\data\\configurations\\groupconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\data\\configurations\\groupconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\data\\configurations\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\data\\configurations\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\dtos\\groupdtos\\getgroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\dtos\\groupdtos\\getgroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\dtos\\groupdtos\\updategroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\dtos\\groupdtos\\updategroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\dtos\\groupdtos\\creategroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\dtos\\groupdtos\\creategroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\dtos\\studentdtos\\getstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\dtos\\studentdtos\\getstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\dtos\\studentdtos\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\dtos\\studentdtos\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\dtos\\studentdtos\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\dtos\\studentdtos\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\data\\stumanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\data\\stumanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|c:\\users\\gunelemu\\desktop\\apipractise\\apipractise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B5ECF85-C791-4966-9ED0-4A40149EC731}|ApiPractise\\ApiPractise.csproj|solutionrelative:apipractise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GroupConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Data\\Configurations\\GroupConfiguration.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\Data\\Configurations\\GroupConfiguration.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Data\\Configurations\\GroupConfiguration.cs",
+              "RelativeToolTip": "ApiPractise\\Data\\Configurations\\GroupConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T10:01:34.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Data\\Configurations\\StudentConfiguration.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\Data\\Configurations\\StudentConfiguration.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Data\\Configurations\\StudentConfiguration.cs",
+              "RelativeToolTip": "ApiPractise\\Data\\Configurations\\StudentConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:45:39.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetGroupDto.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\GroupDtos\\GetGroupDto.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\DTOs\\GroupDtos\\GetGroupDto.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\GroupDtos\\GetGroupDto.cs",
+              "RelativeToolTip": "ApiPractise\\DTOs\\GroupDtos\\GetGroupDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:42:47.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateGroupDto.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\GroupDtos\\UpdateGroupDto.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\DTOs\\GroupDtos\\UpdateGroupDto.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\GroupDtos\\UpdateGroupDto.cs",
+              "RelativeToolTip": "ApiPractise\\DTOs\\GroupDtos\\UpdateGroupDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:42:38.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateGroupDto.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\GroupDtos\\CreateGroupDto.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\DTOs\\GroupDtos\\CreateGroupDto.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\GroupDtos\\CreateGroupDto.cs",
+              "RelativeToolTip": "ApiPractise\\DTOs\\GroupDtos\\CreateGroupDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:42:26.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\StudentDtos\\GetStudentDto.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\DTOs\\StudentDtos\\GetStudentDto.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\StudentDtos\\GetStudentDto.cs",
+              "RelativeToolTip": "ApiPractise\\DTOs\\StudentDtos\\GetStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:41:42.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\StudentDtos\\UpdateStudentDto.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\DTOs\\StudentDtos\\UpdateStudentDto.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\StudentDtos\\UpdateStudentDto.cs",
+              "RelativeToolTip": "ApiPractise\\DTOs\\StudentDtos\\UpdateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:41:15.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\StudentDtos\\CreateStudentDto.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\DTOs\\StudentDtos\\CreateStudentDto.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\DTOs\\StudentDtos\\CreateStudentDto.cs",
+              "RelativeToolTip": "ApiPractise\\DTOs\\StudentDtos\\CreateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:40:42.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "ApiPractise\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:38:47.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Models\\Group.cs",
+              "RelativeToolTip": "ApiPractise\\Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:38:39.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Models\\Student.cs",
+              "RelativeToolTip": "ApiPractise\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:38:31.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StuManagementDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Data\\StuManagementDbContext.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\Data\\StuManagementDbContext.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Data\\StuManagementDbContext.cs",
+              "RelativeToolTip": "ApiPractise\\Data\\StuManagementDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:37:49.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Program.cs",
+              "RelativeDocumentMoniker": "ApiPractise\\Program.cs",
+              "ToolTip": "C:\\Users\\gunelemu\\Desktop\\ApiPractise\\ApiPractise\\Program.cs",
+              "RelativeToolTip": "ApiPractise\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:25:30.057Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
